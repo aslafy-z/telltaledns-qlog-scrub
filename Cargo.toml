@@ -1,0 +1,11 @@
+[package]
+name = "qlog-scrub"
+version = "0.1.0"
+edition = "2024"
+description = "Remove a domain's rows from TelltaleDNS query-log segments"
+publish = false
+
+[dependencies]
+# The segment reader and format helpers of the TelltaleDNS release whose files
+# this rewrites. Bump the tag together with the server.
+telltale-store = { git = "https://github.com/paimonsoror/telltaledns", tag = "v0.11.0" }
